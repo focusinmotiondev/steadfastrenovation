@@ -10,51 +10,45 @@ export default function HomePage() {
   const [loaded, setLoaded] = useState(false);
   useEffect(() => { requestAnimationFrame(() => setLoaded(true)); }, []);
 
-  const heroImages = [
-    "/images/kitchen-white-crystal-pendant.png",
-    "/images/staircase-geometric-tile.png",
-    "/images/bathroom-marble-shower.png",
-    "/images/basement-entertainment-fireplace.png",
-  ];
-
   return (
     <div>
-      {/* ─── HERO ─── */}
-      <section style={{ background: C.bgDark, minHeight: "100vh", display: "flex", alignItems: "center", overflow: "hidden" }}>
-        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "140px 48px 80px", width: "100%", display: "grid", gridTemplateColumns: "1fr 1fr", gap: 64, alignItems: "center" }} className="hero-grid">
-          {/* Left text */}
-          <div style={{ opacity: loaded ? 1 : 0, transform: loaded ? "none" : "translateY(32px)", transition: "all 1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s" }}>
-            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 16px", borderRadius: 100, border: "1px solid rgba(201,169,110,0.3)", marginBottom: 32 }}>
+      {/* ─── VIDEO HERO ─── */}
+      <section style={{ position: "relative", minHeight: "100vh", display: "flex", alignItems: "center", overflow: "hidden" }}>
+        {/* Background video */}
+        <video
+          autoPlay loop muted playsInline
+          style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", zIndex: 0 }}
+        >
+          <source src="/videos/landing-v2.mp4" type="video/mp4" />
+        </video>
+        {/* Dark overlay */}
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.75) 100%)", zIndex: 1 }} />
+        {/* Content */}
+        <div style={{ position: "relative", zIndex: 2, maxWidth: 1400, margin: "0 auto", padding: "160px 48px 100px", width: "100%" }}>
+          <div style={{ maxWidth: 680, opacity: loaded ? 1 : 0, transform: loaded ? "none" : "translateY(32px)", transition: "all 1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s" }}>
+            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 16px", borderRadius: 100, border: "1px solid rgba(201,169,110,0.4)", background: "rgba(201,169,110,0.1)", marginBottom: 32 }}>
               <div style={{ width: 6, height: 6, borderRadius: "50%", background: C.accent }} />
               <span style={{ fontFamily: "var(--font-body)", fontSize: 12, fontWeight: 500, letterSpacing: 1.5, textTransform: "uppercase", color: C.accent }}>Licensed &amp; Insured</span>
             </div>
             <h1 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 600, color: "#fff", lineHeight: 1.05, marginBottom: 24, letterSpacing: "-0.02em" }}>
               We build homes<br />people love
             </h1>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: 17, color: "rgba(255,255,255,0.55)", lineHeight: 1.7, maxWidth: 440, marginBottom: 40 }}>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 18, color: "rgba(255,255,255,0.65)", lineHeight: 1.7, maxWidth: 500, marginBottom: 40 }}>
               Full-service renovations across the Greater Toronto Area. Kitchens, bathrooms, basements, and complete home transformations.
             </p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginBottom: 56 }}>
               <BtnPrimary onClick={() => router.push("/contact")}>Get a Free Quote <IcoArrow size={16} color="#fff" /></BtnPrimary>
-              <BtnOutline onClick={() => router.push("/projects")} style={{ color: "rgba(255,255,255,0.8)", borderColor: "rgba(255,255,255,0.2)" }}>View Our Work</BtnOutline>
+              <BtnOutline onClick={() => router.push("/projects")} style={{ color: "rgba(255,255,255,0.9)", borderColor: "rgba(255,255,255,0.25)" }}>View Our Work</BtnOutline>
             </div>
             {/* Stats row */}
             <div style={{ display: "flex", gap: 48 }} className="hero-stats">
               {[["15+", "Years"], ["100+", "Projects"], ["4.9/5", "Rating"]].map(([val, label]) => (
                 <div key={label}>
                   <div style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 700, color: C.accent }}>{val}</div>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "rgba(255,255,255,0.4)", letterSpacing: 0.5, marginTop: 2 }}>{label}</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "rgba(255,255,255,0.5)", letterSpacing: 0.5, marginTop: 2 }}>{label}</div>
                 </div>
               ))}
             </div>
-          </div>
-          {/* Right photo grid */}
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12, opacity: loaded ? 1 : 0, transform: loaded ? "none" : "translateY(48px)", transition: "all 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.4s" }} className="hero-photos">
-            {heroImages.map((src, i) => (
-              <div key={i} style={{ borderRadius: 12, overflow: "hidden", height: i === 0 || i === 3 ? 280 : 220, transform: i % 2 === 1 ? "translateY(32px)" : "none" }}>
-                <img src={src} alt="Steadfast Renovation project" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
-              </div>
-            ))}
           </div>
         </div>
       </section>
