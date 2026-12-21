@@ -28,7 +28,7 @@ export const NAV_ITEMS = [
 
 export const SERVICES = [
   { title: "Kitchens", slug: "kitchen", desc: "Custom cabinetry, premium countertops, modern layouts, and smart storage solutions designed around how you actually cook and live.", img: "/images/kitchen-white-marble-island.png", features: ["Custom Cabinetry", "Countertop Installation", "Island Design", "Appliance Integration", "Lighting Design", "Plumbing Upgrades"] },
-  { title: "Bathrooms", slug: "bathroom", desc: "Spa-inspired ensuites, powder rooms, and family bathrooms featuring heated floors, frameless glass, and luxury tile work.", img: "/images/bathroom-marble-shower.png", features: ["Walk-in Showers", "Freestanding Tubs", "Heated Floors", "Custom Vanities", "Tile Work", "Fixture Upgrades"] },
+  { title: "Bathrooms", slug: "bathroom", desc: "Spa-inspired ensuites, powder rooms, and family bathrooms featuring heated floors, frameless glass, and luxury tile work.", img: "/images/bathroom-marble-tub-shower.png", features: ["Walk-in Showers", "Freestanding Tubs", "Heated Floors", "Custom Vanities", "Tile Work", "Fixture Upgrades"] },
   { title: "Basements", slug: "basement", desc: "From unfinished shells to entertainment hubs, home offices, gyms, or income-generating apartments. We maximize every square foot.", img: "/images/basement-entertainment-fireplace.png", features: ["Home Theatres", "Wet Bars", "Home Offices", "Guest Suites", "Gym Spaces", "Egress Windows"] },
   { title: "Full Home", slug: "full", desc: "Complete interior and exterior transformations. We handle structural changes, open-concept conversions, additions, and everything in between.", img: "/images/foyer-columns.png", features: ["Open Concept", "Structural Changes", "Second Storeys", "Whole-Home Design", "Permit Management", "Trade Coordination"] },
   { title: "Custom Builds", slug: "custom", desc: "Purpose-built spaces designed from the ground up. Home offices, laneway suites, garage conversions, and bespoke additions.", img: "/images/living-room-stone-fireplace.png", features: ["Laneway Suites", "Garage Conversions", "Home Additions", "ADU Construction", "Custom Design", "Zoning Support"] },
@@ -52,13 +52,20 @@ export const PROJECTS = [
   { title: "Stone Fireplace", sub: "Stone surround, wood beam ceiling, chandelier, mounted TV", category: "Custom", img: "/images/living-room-stone-fireplace.png" },
   { title: "Bathroom Vanity", sub: "LED mirror, navy vanity, marble countertop, grey tile", category: "Bathroom", img: "/images/bathroom-grey-led-mirror.png" },
   { title: "Kitchen Design", sub: "White cabinets, grey counters, black crown molding, pendants", category: "Kitchen", img: "/images/kitchen-white-pendants.png" },
+  { title: "Marble Kitchen", sub: "Full marble island, gold cage pendant, velvet bar stools", category: "Kitchen", img: "/images/kitchen-marble-island-wide.png" },
+  { title: "Kitchen with Patio", sub: "White marble counters, natural light, patio door access", category: "Kitchen", img: "/images/kitchen-marble-patio.png" },
+  { title: "Crystal Kitchen", sub: "Crystal chandelier, quartz waterfall island, gas range", category: "Kitchen", img: "/images/kitchen-crystal-chandelier.png" },
+  { title: "Master Bedroom", sub: "Tufted headboard, hardwood floors, recessed lighting", category: "Full Home", img: "/images/bedroom-master-tufted.png" },
+  { title: "Custom Bar", sub: "Built-in shelving, wine fridge, glass-front cabinets", category: "Custom", img: "/images/bar-custom-builtin.png" },
+  { title: "Black Powder Room", sub: "Fluted panels, gold arch mirror, black vessel sink", category: "Bathroom", img: "/images/powder-room-black-gold.png" },
+  { title: "Entertainment Feature", sub: "Black fluted panels, LED accents, floating console", category: "Custom", img: "/images/entertainment-wall-black-fluted.png" },
 ];
 
 // Before & After — real project photos
 export const BEFORE_AFTER = [
   { title: "Front Door Upgrade", before: "/images/door-before.png", after: "/images/door-after.png", video: "/images/door-before-after.mp4", featured: true },
-  { title: "Fireplace Feature Wall", before: "/images/fireplace-before.png", after: "/images/basement-entertainment-fireplace.png" },
-  { title: "Basement Transformation", before: "/images/basement-framing.png", after: "/images/basement-coffered-ceiling.png" },
+  { title: "Fireplace Feature Wall", before: "/images/fireplace-before.png", after: "/images/entertainment-wall-black-fluted.png" },
+  { title: "Basement Transformation", before: "/images/basement-framing.png", after: "/images/basement-entertainment-fireplace.png" },
 ];
 
 // In-progress / crew shots for About and other pages

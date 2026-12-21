@@ -13,7 +13,7 @@ export default function HomePage() {
   return (
     <div>
       {/* ─── VIDEO HERO ─── */}
-      <section style={{ position: "relative", minHeight: "100vh", display: "flex", alignItems: "center", overflow: "hidden" }}>
+      <section style={{ position: "relative", height: "75vh", minHeight: 480, maxHeight: 720, display: "flex", alignItems: "center", overflow: "hidden" }}>
         {/* Background video */}
         <video
           autoPlay loop muted playsInline
@@ -22,9 +22,9 @@ export default function HomePage() {
           <source src="/videos/landing-v2.mp4" type="video/mp4" />
         </video>
         {/* Dark overlay */}
-        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.75) 100%)", zIndex: 1 }} />
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.7) 100%)", zIndex: 1 }} />
         {/* Content */}
-        <div style={{ position: "relative", zIndex: 2, maxWidth: 1400, margin: "0 auto", padding: "160px 48px 100px", width: "100%" }}>
+        <div style={{ position: "relative", zIndex: 2, maxWidth: 1400, margin: "0 auto", padding: "120px 48px 60px", width: "100%" }}>
           <div style={{ maxWidth: 680, opacity: loaded ? 1 : 0, transform: loaded ? "none" : "translateY(32px)", transition: "all 1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s" }}>
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 16px", borderRadius: 100, border: "1px solid rgba(201,169,110,0.4)", background: "rgba(201,169,110,0.1)", marginBottom: 32 }}>
               <div style={{ width: 6, height: 6, borderRadius: "50%", background: C.accent }} />
