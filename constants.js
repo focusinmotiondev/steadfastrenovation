@@ -27,35 +27,45 @@ export const NAV_ITEMS = [
 ];
 
 export const SERVICES = [
-  { title: "Kitchens", slug: "kitchen", desc: "Custom cabinetry, premium countertops, modern layouts, and smart storage solutions designed around how you actually cook and live.", img: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80", features: ["Custom Cabinetry", "Countertop Installation", "Island Design", "Appliance Integration", "Lighting Design", "Plumbing Upgrades"] },
-  { title: "Bathrooms", slug: "bathroom", desc: "Spa-inspired ensuites, powder rooms, and family bathrooms featuring heated floors, frameless glass, and luxury tile work.", img: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80", features: ["Walk-in Showers", "Freestanding Tubs", "Heated Floors", "Custom Vanities", "Tile Work", "Fixture Upgrades"] },
-  { title: "Basements", slug: "basement", desc: "From unfinished shells to entertainment hubs, home offices, gyms, or income-generating apartments — we maximize every square foot.", img: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80", features: ["Home Theatres", "Wet Bars", "Home Offices", "Guest Suites", "Gym Spaces", "Egress Windows"] },
-  { title: "Full Home", slug: "full", desc: "Complete interior and exterior transformations. We handle structural changes, open-concept conversions, additions, and everything in between.", img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80", features: ["Open Concept", "Structural Changes", "Second Storeys", "Whole-Home Design", "Permit Management", "Trade Coordination"] },
-  { title: "Custom Builds", slug: "custom", desc: "Purpose-built spaces designed from the ground up. Home offices, laneway suites, garage conversions, and bespoke additions.", img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80", features: ["Laneway Suites", "Garage Conversions", "Home Additions", "ADU Construction", "Custom Design", "Zoning Support"] },
-  { title: "Exterior", slug: "exterior", desc: "Curb appeal that lasts. Siding, roofing, windows, doors, decks, landscaping, and outdoor living spaces built for Canadian weather.", img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80", features: ["Siding & Cladding", "Roofing", "Windows & Doors", "Decks & Patios", "Landscaping", "Outdoor Kitchens"] },
+  { title: "Kitchens", slug: "kitchen", desc: "Custom cabinetry, premium countertops, modern layouts, and smart storage solutions designed around how you actually cook and live.", img: "/images/kitchen-white-marble-island.png", features: ["Custom Cabinetry", "Countertop Installation", "Island Design", "Appliance Integration", "Lighting Design", "Plumbing Upgrades"] },
+  { title: "Bathrooms", slug: "bathroom", desc: "Spa-inspired ensuites, powder rooms, and family bathrooms featuring heated floors, frameless glass, and luxury tile work.", img: "/images/bathroom-marble-shower.png", features: ["Walk-in Showers", "Freestanding Tubs", "Heated Floors", "Custom Vanities", "Tile Work", "Fixture Upgrades"] },
+  { title: "Basements", slug: "basement", desc: "From unfinished shells to entertainment hubs, home offices, gyms, or income-generating apartments. We maximize every square foot.", img: "/images/basement-entertainment-fireplace.png", features: ["Home Theatres", "Wet Bars", "Home Offices", "Guest Suites", "Gym Spaces", "Egress Windows"] },
+  { title: "Full Home", slug: "full", desc: "Complete interior and exterior transformations. We handle structural changes, open-concept conversions, additions, and everything in between.", img: "/images/foyer-columns.png", features: ["Open Concept", "Structural Changes", "Second Storeys", "Whole-Home Design", "Permit Management", "Trade Coordination"] },
+  { title: "Custom Builds", slug: "custom", desc: "Purpose-built spaces designed from the ground up. Home offices, laneway suites, garage conversions, and bespoke additions.", img: "/images/living-room-stone-fireplace.png", features: ["Laneway Suites", "Garage Conversions", "Home Additions", "ADU Construction", "Custom Design", "Zoning Support"] },
+  { title: "Exterior", slug: "exterior", desc: "Curb appeal that lasts. Siding, roofing, windows, doors, decks, landscaping, and outdoor living spaces built for Canadian weather.", img: "/images/door-after.png", features: ["Siding & Cladding", "Roofing", "Windows & Doors", "Decks & Patios", "Landscaping", "Outdoor Kitchens"] },
 ];
 
 export const PROJECTS = [
-  { title: "High Park", sub: "Modern Kitchen & Main Floor", category: "Kitchen", img: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80", location: "Toronto" },
-  { title: "Lakeview", sub: "Complete Bathroom Suite", category: "Bathroom", img: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80", location: "Burlington" },
-  { title: "Upper Beaches", sub: "Full Basement Entertainment", category: "Basement", img: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80", location: "Toronto" },
-  { title: "Ancaster", sub: "Heritage Home Renovation", category: "Full Home", img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80", location: "Hamilton" },
-  { title: "Roncesvalles", sub: "Open Concept Conversion", category: "Full Home", img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80", location: "Toronto" },
-  { title: "Port Credit", sub: "Luxury Master Ensuite", category: "Bathroom", img: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80", location: "Mississauga" },
+  { title: "Modern Kitchen", sub: "White cabinetry, marble countertops, crystal pendant lighting", category: "Kitchen", img: "/images/kitchen-white-crystal-pendant.png" },
+  { title: "Luxury Bathroom", sub: "Walk-in shower, marble tile, frameless glass enclosure", category: "Bathroom", img: "/images/bathroom-marble-shower.png" },
+  { title: "Basement Entertainment", sub: "3D geometric tile, electric fireplace, custom TV wall", category: "Basement", img: "/images/basement-entertainment-fireplace.png" },
+  { title: "Custom Staircase", sub: "Curved iron balusters, hardwood treads, geometric accent wall", category: "Full Home", img: "/images/staircase-geometric-tile.png" },
+  { title: "Powder Room", sub: "Fluted accent wall, vessel sink, gold-framed mirror", category: "Bathroom", img: "/images/powder-room-vessel-sink.png" },
+  { title: "Kitchen Renovation", sub: "Grey cabinets, quartz countertops, stainless appliances", category: "Kitchen", img: "/images/kitchen-grey-cabinets.png" },
+  { title: "Full Home Interior", sub: "Open concept, columns, coffered ceilings, hardwood floors", category: "Full Home", img: "/images/foyer-columns.png" },
+  { title: "Entertainment Wall", sub: "Black fluted panels, LED strips, integrated TV mount", category: "Custom", img: "/images/entertainment-unit-dark.png" },
+  { title: "Master Bathroom", sub: "Soaker tub, glass shower, marble tile, rain shower panel", category: "Bathroom", img: "/images/bathroom-soaker-tub.png" },
+  { title: "Grand Staircase", sub: "Curved design, iron spindles, white columns, hardwood", category: "Full Home", img: "/images/staircase-grand-curved.png" },
+  { title: "Kitchen Remodel", sub: "Cream cabinets, marble backsplash, stainless hood, island", category: "Kitchen", img: "/images/kitchen-cream-cabinets.png" },
+  { title: "Basement Lounge", sub: "Coffered ceiling, wainscoting, open layout, hardwood", category: "Basement", img: "/images/basement-coffered-ceiling.png" },
+  { title: "Home Gym", sub: "Treadmill, Echo Bike, ceiling-mounted TV, floor-to-ceiling windows", category: "Custom", img: "/images/home-gym.png" },
+  { title: "Stone Fireplace", sub: "Stone surround, wood beam ceiling, chandelier, mounted TV", category: "Custom", img: "/images/living-room-stone-fireplace.png" },
+  { title: "Bathroom Vanity", sub: "LED mirror, navy vanity, marble countertop, grey tile", category: "Bathroom", img: "/images/bathroom-grey-led-mirror.png" },
+  { title: "Kitchen Design", sub: "White cabinets, grey counters, black crown molding, pendants", category: "Kitchen", img: "/images/kitchen-white-pendants.png" },
 ];
 
-export const TESTIMONIALS = [
-  { name: "Sarah & David Mitchell", location: "Oakville, ON", text: "We couldn't be more thrilled with our home. The team at Steadfast made the process straightforward with incredible attention to detail and a design team that turned everything they touched into gold.", rating: 5, project: "Kitchen & Main Floor" },
-  { name: "James Thornton", location: "Burlington, ON", text: "From the initial consultation to the final walkthrough, every step was handled with precision and care. Our basement is now the favourite room in the house. These guys are the real deal.", rating: 5, project: "Basement Finishing" },
-  { name: "The Patel Family", location: "Mississauga, ON", text: "We trusted Steadfast with our entire main floor renovation and they exceeded every expectation. On time, on budget, and the quality of work speaks for itself. We've already recommended them to three neighbours.", rating: 5, project: "Full Home Renovation" },
-];
-
-// Before & After projects — placeholder images (replace with real ones)
+// Before & After — real project photos
 export const BEFORE_AFTER = [
-  { title: "Basement Transformation", location: "Toronto, ON", before: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=80", after: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80", featured: true },
-  { title: "Kitchen Overhaul", location: "Oakville, ON", before: "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=800&q=80", after: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" },
-  { title: "Bathroom Renovation", location: "Burlington, ON", before: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80", after: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80" },
-  { title: "Living Room Redesign", location: "Mississauga, ON", before: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80", after: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" },
-  { title: "Master Ensuite", location: "Hamilton, ON", before: "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=800&q=80", after: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80" },
-  { title: "Open Concept Main Floor", location: "Vaughan, ON", before: "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=800&q=80", after: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" },
+  { title: "Front Door Upgrade", before: "/images/door-before.png", after: "/images/door-after.png", video: "/images/door-before-after.mp4", featured: true },
+  { title: "Fireplace Feature Wall", before: "/images/fireplace-before.png", after: "/images/basement-entertainment-fireplace.png" },
+  { title: "Basement Transformation", before: "/images/basement-framing.png", after: "/images/basement-coffered-ceiling.png" },
+];
+
+// In-progress / crew shots for About and other pages
+export const CREW_SHOTS = [
+  { title: "Backsplash Installation", img: "/images/crew-backsplash.png" },
+  { title: "Stone Countertop Install", img: "/images/crew-stone-slab.png" },
+  { title: "Staircase Railing Work", img: "/images/crew-staircase-install.png" },
+  { title: "Drywall & Ceiling Work", img: "/images/crew-drywall-ceiling.png" },
+  { title: "Window Installation", img: "/images/crew-window-install.png" },
 ];

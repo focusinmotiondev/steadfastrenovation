@@ -1,8 +1,8 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { C, TESTIMONIALS } from "../constants";
-import { Reveal, SectionLabel, BtnPrimary, IcoArrow, IcoCheck, IcoStar, IcoQuote } from "../components";
+import { C, CREW_SHOTS } from "../constants";
+import { Reveal, SectionLabel, BtnPrimary, IcoArrow, IcoCheck } from "../components";
 
 export default function AboutPage() {
   const router = useRouter();
@@ -11,22 +11,22 @@ export default function AboutPage() {
     <div>
       {/* ─── HERO ─── */}
       <section style={{ background: C.bgDark, padding: "160px 0 80px", textAlign: "center" }}>
-        <div style={{ maxWidth: 1320, margin: "0 auto", padding: "0 36px" }}>
+        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 48px" }}>
           <Reveal>
             <SectionLabel>About Us</SectionLabel>
-            <h1 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(36px, 5vw, 60px)", fontWeight: 600, color: "#fff", lineHeight: 1.1, marginBottom: 16 }}>Built on Trust,<br />Delivered with Pride</h1>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: 17, color: "rgba(255,255,255,0.6)", maxWidth: 580, margin: "0 auto" }}>Since 2010, Steadfast Renovation has been transforming Ontario homes with craftsmanship, transparency, and care.</p>
+            <h1 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(36px, 5vw, 60px)", fontWeight: 600, color: "#fff", lineHeight: 1.08, marginBottom: 16 }}>Built on Trust,<br />Delivered with Pride</h1>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 17, color: "rgba(255,255,255,0.5)", maxWidth: 580, margin: "0 auto" }}>Since 2010, Steadfast Renovation has been transforming Ontario homes with craftsmanship, transparency, and care.</p>
           </Reveal>
         </div>
       </section>
 
       {/* ─── STORY ─── */}
       <section style={{ background: C.bg, padding: "96px 0" }}>
-        <div style={{ maxWidth: 1320, margin: "0 auto", padding: "0 36px" }}>
+        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 48px" }}>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 64, alignItems: "center" }} className="about-grid">
             <Reveal>
               <div style={{ overflow: "hidden", borderRadius: 12, height: 480 }}>
-                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Construction" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+                <img src="/images/crew-backsplash.png" alt="Steadfast Renovation crew at work" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
               </div>
             </Reveal>
             <Reveal delay={0.15}>
@@ -53,7 +53,7 @@ export default function AboutPage() {
 
       {/* ─── STATS ─── */}
       <section style={{ background: C.bgDark, padding: "72px 0" }}>
-        <div style={{ maxWidth: 1320, margin: "0 auto", padding: "0 36px" }}>
+        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 48px" }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 24, textAlign: "center" }} className="stats-row">
             {[
               ["2010", "Founded"],
@@ -74,7 +74,7 @@ export default function AboutPage() {
 
       {/* ─── WHY CHOOSE US ─── */}
       <section style={{ background: C.white, padding: "96px 0" }}>
-        <div style={{ maxWidth: 1320, margin: "0 auto", padding: "0 36px" }}>
+        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 48px" }}>
           <Reveal>
             <div style={{ textAlign: "center", marginBottom: 48 }}>
               <SectionLabel>Why Steadfast</SectionLabel>
@@ -101,25 +101,22 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ─── TESTIMONIALS ─── */}
-      <section style={{ background: C.bg, padding: "96px 0", borderTop: `1px solid ${C.borderLight}` }}>
-        <div style={{ maxWidth: 1320, margin: "0 auto", padding: "0 36px" }}>
+      {/* ─── OUR CREW ─── */}
+      <section style={{ background: C.bg, padding: "80px 0", borderTop: `1px solid ${C.borderLight}` }}>
+        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 48px" }}>
           <Reveal>
             <div style={{ textAlign: "center", marginBottom: 48 }}>
-              <SectionLabel>Testimonials</SectionLabel>
-              <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(28px, 3.5vw, 42px)", fontWeight: 600, color: C.text, lineHeight: 1.15 }}>Hear from Our Clients</h2>
+              <SectionLabel>Behind the Scenes</SectionLabel>
+              <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(28px, 3.5vw, 42px)", fontWeight: 600, color: C.text, lineHeight: 1.15 }}>Our Team at Work</h2>
             </div>
           </Reveal>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 20 }} className="trust-grid">
-            {TESTIMONIALS.map((t, i) => (
-              <Reveal key={i} delay={i * 0.08}>
-                <div style={{ background: C.white, borderRadius: 16, padding: 28, border: `1px solid ${C.borderLight}`, height: "100%", display: "flex", flexDirection: "column" }}>
-                  <IcoQuote size={32} />
-                  <p style={{ fontFamily: "var(--font-body)", fontSize: 15, color: C.textMid, lineHeight: 1.75, margin: "16px 0 20px", flex: 1 }}>{t.text}</p>
-                  <div style={{ display: "flex", gap: 3, marginBottom: 12 }}>{[...Array(t.rating)].map((_, j) => <IcoStar key={j} />)}</div>
-                  <p style={{ fontFamily: "var(--font-body)", fontSize: 15, fontWeight: 600, color: C.text }}>{t.name}</p>
-                  <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: C.textLight }}>{t.location} &bull; {t.project}</p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 16 }} className="crew-grid-about">
+            {CREW_SHOTS.map((c, i) => (
+              <Reveal key={i} delay={i * 0.06}>
+                <div style={{ borderRadius: 12, overflow: "hidden", height: 260 }}>
+                  <img src={c.img} alt={c.title} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
                 </div>
+                <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: C.textMid, marginTop: 8 }}>{c.title}</p>
               </Reveal>
             ))}
           </div>
@@ -128,10 +125,10 @@ export default function AboutPage() {
 
       {/* ─── CTA ─── */}
       <section style={{ background: C.bgDark, padding: "96px 0" }}>
-        <div style={{ maxWidth: 1320, margin: "0 auto", padding: "0 36px", textAlign: "center" }}>
+        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 48px", textAlign: "center" }}>
           <Reveal>
             <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(32px, 4vw, 50px)", fontWeight: 600, color: "#fff", lineHeight: 1.1, marginBottom: 16 }}>Ready to get started?</h2>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "rgba(255,255,255,0.6)", maxWidth: 460, margin: "0 auto 36px" }}>Book a free consultation and let's talk about bringing your vision to life.</p>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "rgba(255,255,255,0.5)", maxWidth: 460, margin: "0 auto 36px" }}>Book a free consultation and let's talk about bringing your vision to life.</p>
             <BtnPrimary onClick={() => router.push("/contact")}>Book Your Consultation <IcoArrow size={16} color="#fff" /></BtnPrimary>
           </Reveal>
         </div>
